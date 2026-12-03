@@ -1,3 +1,6 @@
+// CHANGED IN PROJECT 2: rewritten to run hello.s and echo.s and act as the
+// serial terminal on their UART pins.
+
 `timescale 10ns/10ns
 `include "top.sv"
 

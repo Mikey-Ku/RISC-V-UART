@@ -1,3 +1,5 @@
+    # NEW IN PROJECT 2: prints "Hello, World!!" over the UART once a second.
+
     # Store "Hello, World!!\r\n" at data address 0 (the next word stays 0 as the terminator).
     lui t0, %hi(0x6C6C6548)         # "Hell"
     addi t0, t0, %lo(0x6C6C6548)

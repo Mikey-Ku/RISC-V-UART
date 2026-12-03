@@ -1,3 +1,6 @@
+// CHANGED IN PROJECT 2: added the UART pins _20a (tx) and _18a (rx) and
+// connected them to memory.sv. The default program is now programs/hello.
+
 `include "memory.sv"
 `include "cpu.sv"
 

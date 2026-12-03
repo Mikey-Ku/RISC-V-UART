@@ -1,4 +1,4 @@
-// UART transmitter (8N1)
+// NEW IN PROJECT 2: UART transmitter (8N1)
 
 module uart_tx #(
     parameter CLKS_PER_BIT = 104            // CLK freq is 12MHz, so 104 cycles per bit is 115200 baud

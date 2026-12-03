@@ -1,3 +1,5 @@
+    # NEW IN PROJECT 2: sends back every byte the UART receives.
+
     # Wait for a received byte, then send it back.
 loop:
     lw t0, -20(x0)                  # 0xFFFFFFEC = { valid, byte }

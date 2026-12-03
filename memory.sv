@@ -1,3 +1,6 @@
+// CHANGED IN PROJECT 2: added the UART registers at 0xFFFFFFF0 and 0xFFFFFFEC
+// and the uart_txd / uart_rxd ports. Everything else is the course-provided file.
+
 // RV32I memory module
 
 // Implements 4kB of data memory and 4kB of instruction memory in a unified 

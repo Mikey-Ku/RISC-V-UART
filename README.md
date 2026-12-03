@@ -25,6 +25,19 @@ A program reaches them with a negative offset from `x0`, for example `sw a0, -16
 a character. `top.sv` puts the transmitter on pin 11 (`_20a`) and the receiver on pin 10
 (`_18a`).
 
+## Files
+
+`project1/` holds the files copied from Project 1 without any changes: the processor
+(`cpu.sv`, `alu.sv`, `branch.sv`, `immediate.sv`, `register_file.sv`), the pin file, and
+`split_memhfile.py`. The Makefile reads them from there.
+
+Everything at the top level is new or changed for Project 2, and the first lines of each of
+those files say which:
+
+- New: `uart_tx.sv`, `uart_rx.sv`, `programs/hello.s`, `programs/echo.s`
+- Changed: `memory.sv` (UART registers), `top.sv` (UART pins), `top_tb.sv` (serial
+  terminal test bench), `Makefile` (paths)
+
 ## Programs
 
 `hello.s` prints `Hello, World!!` followed by a carriage return and line feed, toggles the
