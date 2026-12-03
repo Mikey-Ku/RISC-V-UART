@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 834 362" width="834" height="362" font-family="Arial, Helvetica, sans-serif">
+<rect width="834" height="362" fill="#fff"/>
+<text x="6" y="16" font-size="12" font-weight="700">(a) programs/hello</text>
+<text x="6" y="39.0" font-size="11">tx start</text>
+<path d="M92.0 42 L108.6 42 L108.6 28 L109.8 28 L108.9 42 L445.8 42 L445.8 28 L447.0 28 L446.2 42 L783.1 42 L783.1 28 L784.3 28 L783.4 42 L822.0 42" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="6" y="63.0" font-size="11">tx busy</text>
+<path d="M92.0 66 L108.8 66 L108.8 52 L440.6 52 L440.6 66 L446.0 66 L446.0 52 L777.8 52 L777.8 66 L783.2 66 L783.2 52 L822.0 52" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M109.8 84 V78 H439.6 V84" fill="none" stroke="#444"/>
+<text x="274.7" y="74" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'H' = 0x48</text>
+<line x1="141.9" y1="88" x2="141.9" y2="108" stroke="#ccc"/>
+<line x1="175.1" y1="88" x2="175.1" y2="108" stroke="#ccc"/>
+<line x1="208.3" y1="88" x2="208.3" y2="108" stroke="#ccc"/>
+<line x1="241.5" y1="88" x2="241.5" y2="108" stroke="#ccc"/>
+<line x1="274.7" y1="88" x2="274.7" y2="108" stroke="#ccc"/>
+<line x1="307.8" y1="88" x2="307.8" y2="108" stroke="#ccc"/>
+<line x1="341.0" y1="88" x2="341.0" y2="108" stroke="#ccc"/>
+<line x1="374.2" y1="88" x2="374.2" y2="108" stroke="#ccc"/>
+<line x1="407.4" y1="88" x2="407.4" y2="108" stroke="#ccc"/>
+<path d="M447.0 84 V78 H776.8 V84" fill="none" stroke="#444"/>
+<text x="611.9" y="74" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'e' = 0x65</text>
+<line x1="479.2" y1="88" x2="479.2" y2="108" stroke="#ccc"/>
+<line x1="512.4" y1="88" x2="512.4" y2="108" stroke="#ccc"/>
+<line x1="545.5" y1="88" x2="545.5" y2="108" stroke="#ccc"/>
+<line x1="578.7" y1="88" x2="578.7" y2="108" stroke="#ccc"/>
+<line x1="611.9" y1="88" x2="611.9" y2="108" stroke="#ccc"/>
+<line x1="645.1" y1="88" x2="645.1" y2="108" stroke="#ccc"/>
+<line x1="678.3" y1="88" x2="678.3" y2="108" stroke="#ccc"/>
+<line x1="711.4" y1="88" x2="711.4" y2="108" stroke="#ccc"/>
+<line x1="744.6" y1="88" x2="744.6" y2="108" stroke="#ccc"/>
+<text x="6" y="103.0" font-size="11">tx</text>
+<path d="M92.0 92 L108.8 92 L108.8 106 L241.5 106 L241.5 92 L274.7 92 L274.7 106 L341.0 106 L341.0 92 L374.2 92 L374.2 106 L407.4 106 L407.4 92 L446.0 92 L446.0 106 L479.2 106 L479.2 92 L512.4 92 L512.4 106 L545.5 106 L545.5 92 L578.7 92 L578.7 106 L645.1 106 L645.1 92 L711.4 92 L711.4 106 L744.6 106 L744.6 92 L783.2 92 L783.2 106 L822.0 106" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="6" y="134" font-size="12" font-weight="700">(b) programs/echo</text>
+<path d="M109.6 154 V148 H439.4 V154" fill="none" stroke="#444"/>
+<text x="274.5" y="144" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'H' = 0x48</text>
+<line x1="141.8" y1="158" x2="141.8" y2="178" stroke="#ccc"/>
+<line x1="175.0" y1="158" x2="175.0" y2="178" stroke="#ccc"/>
+<line x1="208.1" y1="158" x2="208.1" y2="178" stroke="#ccc"/>
+<line x1="241.3" y1="158" x2="241.3" y2="178" stroke="#ccc"/>
+<line x1="274.5" y1="158" x2="274.5" y2="178" stroke="#ccc"/>
+<line x1="307.7" y1="158" x2="307.7" y2="178" stroke="#ccc"/>
+<line x1="340.9" y1="158" x2="340.9" y2="178" stroke="#ccc"/>
+<line x1="374.0" y1="158" x2="374.0" y2="178" stroke="#ccc"/>
+<line x1="407.2" y1="158" x2="407.2" y2="178" stroke="#ccc"/>
+<path d="M441.4 154 V148 H771.2 V154" fill="none" stroke="#444"/>
+<text x="606.3" y="144" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'i' = 0x69</text>
+<line x1="473.6" y1="158" x2="473.6" y2="178" stroke="#ccc"/>
+<line x1="506.8" y1="158" x2="506.8" y2="178" stroke="#ccc"/>
+<line x1="540.0" y1="158" x2="540.0" y2="178" stroke="#ccc"/>
+<line x1="573.1" y1="158" x2="573.1" y2="178" stroke="#ccc"/>
+<line x1="606.3" y1="158" x2="606.3" y2="178" stroke="#ccc"/>
+<line x1="639.5" y1="158" x2="639.5" y2="178" stroke="#ccc"/>
+<line x1="672.7" y1="158" x2="672.7" y2="178" stroke="#ccc"/>
+<line x1="705.9" y1="158" x2="705.9" y2="178" stroke="#ccc"/>
+<line x1="739.0" y1="158" x2="739.0" y2="178" stroke="#ccc"/>
+<text x="6" y="173.0" font-size="11">rx</text>
+<path d="M92.0 162 L108.6 162 L108.6 176 L241.3 176 L241.3 162 L274.5 162 L274.5 176 L340.9 176 L340.9 162 L374.0 162 L374.0 176 L407.2 176 L407.2 162 L440.4 162 L440.4 176 L473.6 176 L473.6 162 L506.8 162 L506.8 176 L573.1 176 L573.1 162 L606.3 162 L606.3 176 L639.5 176 L639.5 162 L705.9 162 L705.9 176 L739.0 176 L739.0 162 L772.2 162 L772.2 176 L822.0 176" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="6" y="197.0" font-size="11">rx valid</text>
+<path d="M92.0 200 L424.6 200 L424.6 186 L429.1 186 L429.1 200 L756.4 200 L756.4 186 L761.2 186 L761.2 200 L822.0 200" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="6" y="221.0" font-size="11">rx data</text>
+<path d="M92.0 217.0 L95.0 210 L421.6 210 L424.6 217.0 L421.6 224 L95.0 224 Z" fill="#fff" stroke="#000"/>
+<text x="258.3" y="220.5" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">0x00</text>
+<path d="M424.6 217.0 L427.6 210 L753.4 210 L756.4 217.0 L753.4 224 L427.6 224 Z" fill="#fff" stroke="#000"/>
+<text x="590.5" y="220.5" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'H' = 0x48</text>
+<path d="M756.4 217.0 L759.4 210 L819.0 210 L822.0 217.0 L819.0 224 L759.4 224 Z" fill="#fff" stroke="#000"/>
+<text x="6" y="245.0" font-size="11">rx clear</text>
+<path d="M92.0 248 L428.9 248 L428.9 234 L430.1 234 L429.2 248 L761.1 248 L761.1 234 L762.3 234 L761.4 248 L822.0 248" fill="none" stroke="#000" stroke-width="1.4"/>
+<text x="6" y="269.0" font-size="11">tx start</text>
+<path d="M92.0 272 L434.7 272 L434.7 258 L435.9 258 L435.0 272 L769.7 272 L769.7 258 L770.9 258 L770.0 272 L822.0 272" fill="none" stroke="#000" stroke-width="1.4"/>
+<path d="M435.8 290 V284 H765.6 V290" fill="none" stroke="#444"/>
+<text x="600.7" y="280" font-size="10" text-anchor="middle" font-family="Courier New, Courier, monospace">'H' = 0x48</text>
+<line x1="468.0" y1="294" x2="468.0" y2="314" stroke="#ccc"/>
+<line x1="501.2" y1="294" x2="501.2" y2="314" stroke="#ccc"/>
+<line x1="534.4" y1="294" x2="534.4" y2="314" stroke="#ccc"/>
+<line x1="567.6" y1="294" x2="567.6" y2="314" stroke="#ccc"/>
+<line x1="600.7" y1="294" x2="600.7" y2="314" stroke="#ccc"/>
+<line x1="633.9" y1="294" x2="633.9" y2="314" stroke="#ccc"/>
+<line x1="667.1" y1="294" x2="667.1" y2="314" stroke="#ccc"/>
+<line x1="700.3" y1="294" x2="700.3" y2="314" stroke="#ccc"/>
+<line x1="733.5" y1="294" x2="733.5" y2="314" stroke="#ccc"/>
+<text x="6" y="309.0" font-size="11">tx</text>
+<path d="M92.0 298 L434.8 298 L434.8 312 L567.6 312 L567.6 298 L600.7 298 L600.7 312 L667.1 312 L667.1 298 L700.3 298 L700.3 312 L733.5 312 L733.5 298 L769.8 298 L769.8 312 L803.0 312 L803.0 298 L822.0 298" fill="none" stroke="#000" stroke-width="1.4"/>
+<line x1="92" y1="328" x2="822" y2="328" stroke="#000"/>
+<line x1="92.0" y1="328" x2="92.0" y2="332" stroke="#000"/>
+<text x="92.0" y="343" font-size="10" text-anchor="middle">0</text>
+<line x1="168.6" y1="328" x2="168.6" y2="332" stroke="#000"/>
+<text x="168.6" y="343" font-size="10" text-anchor="middle">20</text>
+<line x1="245.1" y1="328" x2="245.1" y2="332" stroke="#000"/>
+<text x="245.1" y="343" font-size="10" text-anchor="middle">40</text>
+<line x1="321.7" y1="328" x2="321.7" y2="332" stroke="#000"/>
+<text x="321.7" y="343" font-size="10" text-anchor="middle">60</text>
+<line x1="398.3" y1="328" x2="398.3" y2="332" stroke="#000"/>
+<text x="398.3" y="343" font-size="10" text-anchor="middle">80</text>
+<line x1="474.9" y1="328" x2="474.9" y2="332" stroke="#000"/>
+<text x="474.9" y="343" font-size="10" text-anchor="middle">100</text>
+<line x1="551.4" y1="328" x2="551.4" y2="332" stroke="#000"/>
+<text x="551.4" y="343" font-size="10" text-anchor="middle">120</text>
+<line x1="628.0" y1="328" x2="628.0" y2="332" stroke="#000"/>
+<text x="628.0" y="343" font-size="10" text-anchor="middle">140</text>
+<line x1="704.6" y1="328" x2="704.6" y2="332" stroke="#000"/>
+<text x="704.6" y="343" font-size="10" text-anchor="middle">160</text>
+<line x1="781.2" y1="328" x2="781.2" y2="332" stroke="#000"/>
+<text x="781.2" y="343" font-size="10" text-anchor="middle">180</text>
+<text x="457.0" y="357" font-size="11" text-anchor="middle">time (µs)</text>
+</svg>
